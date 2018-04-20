@@ -1,1 +1,1 @@
-Welcome to the Drupal wiki!
+https://developer.mozilla.org/en-US/docs/Web
